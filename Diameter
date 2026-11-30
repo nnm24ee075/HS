@@ -1,0 +1,21 @@
+
+1. Diameter of the drill hole (\(D_{H}\))
+
+To ensure a component lead fits easily after the hole is plated, the drill size is calculated using the formula:
+\(D_{H}=(D_{L}+2T_{P})k\)
+• \(D_{L}\): Diameter of the component lead.
+• \(T_{P}\): Thickness of the plating inside the hole.
+• \(k\): Tolerance factor, which varies depending on the lead diameter:
+	• \(k = 1.05\) for \(D_L < 0.5\text{ mm}\)
+	• \(k = 1.1\) for \(0.5 < D_L < 1\text{ mm}\)
+	• \(k = 1.2\) for \(1 < D_L < 2\text{ mm}\)
+	• \(k = 1.3\) for \(D_L > 2\text{ mm}\)
+
+2. Pad diameter (\(D_{P}\))
+
+Once the drill size is determined, the outer copper pad diameter is calculated to ensure enough copper surrounds the hole for a reliable solder joint:
+\(D_{P}=a+2b+c\)
+• \(a\): Finished hole size, found by subtracting the plating thickness from the drill hole diameter (\(a = D_H - 2T_P\)).
+• \(b\): Annular ring requirement (written as angular ring), typically around \(2\text{ mil}\) (or more depending on IPC standards).
+• \(c\): Standard fabrication allowance (accounts for manufacturing tolerances such as drill wander).
+(Note: At the top of the page, \(39.37\) is written—this is the conversion factor from millimeters to mils, as \(1\text{ mm} \approx 39.37\text{ mils}\)).
